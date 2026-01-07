@@ -1,0 +1,27 @@
+[package]
+name = "my_browser"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# GUI Framework
+iced = { version = "0.13", features = ["tokio", "canvas"] }
+
+# Async Runtime
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+# HTTP Client
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+
+# URL Parsing
+url = "2.5"
+
+# HTML Parsing
+scraper = "0.22"
+ego-tree = "0.10"
+
+# CSS Parsing
+lightningcss = "1.0.0-alpha.68"
+
+# Error handling
+thiserror = "2.0"
